@@ -13,7 +13,7 @@ public static class YoloUtil
         {
             int baseIdx = i * stride;
             float conf = tensorData[baseIdx + 4];
-            if (conf < 0.8f)
+            if (conf < 0.7f)
                 continue;
 
             int cls = (int)tensorData[baseIdx + 5];

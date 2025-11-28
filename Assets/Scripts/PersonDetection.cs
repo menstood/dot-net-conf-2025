@@ -8,7 +8,7 @@ using System.Collections.Generic;
 using UnityEngine.Events;
 public class PersonDetection : MonoBehaviour
 {
-    private const float INFERENCE_INTERVAL = .1f;
+    private const float INFERENCE_INTERVAL = .01f;
     public ModelAsset modelAsset;
     public bool isAnnotate;
     public UnityEvent<List<DetectionData>> OnDetect;

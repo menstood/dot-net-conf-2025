@@ -61,8 +61,8 @@ public class Blade : MonoBehaviour
             Vector2 wristKpt = detection.keypoints[10];
             
             // Get dimensions from WebcamFeedController
-            float width = 640;
-            float height = 480;
+            float width = 1280;
+            float height = 800;
             
             if (webcamFeed != null)
             {
@@ -116,8 +116,7 @@ public class Blade : MonoBehaviour
         Vector3 newPosition = targetPosition;
         newPosition.z = 0f;
         
-        // Optional: Add Lerp here if movement is too jittery
-        // newPosition = Vector3.Lerp(transform.position, newPosition, Time.deltaTime * 20f);
+        newPosition = Vector3.Lerp(transform.position, newPosition, Time.deltaTime * 20f);
 
         direction = newPosition - transform.position;
 
